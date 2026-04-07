@@ -1,0 +1,51 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Runtime data
+cameras/
+debug_transcripts/
+clips/
+hls_buffer/
+
+# Models (large files)
+models/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Redis
+dump.rdb
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Video files
+*.mp4
+*.ts
+*.m3u8
+
+# Config secrets
+.env
